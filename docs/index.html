@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>Ebb of Kings</title>
+<meta name="description" content="Strategiespiel im Browser: Führe deine Krieger in 3D-Schlachten über einen trockenen Meeresgrund, sammle 36 Helden und steig den Turm der Gezeiten hinauf.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="o/kompass.webp">
+<link rel="apple-touch-icon" href="o/symbol.png">
+<link rel="stylesheet" href="stil.css"></head><body>
+<canvas id="cv" aria-label="Schlachtfeld in 3D"></canvas><div id="kt" hidden><div id="kb"></div></div><div id="za" aria-hidden="true"></div><main id="ui"></main><div id="top" hidden></div><nav id="nav" aria-label="Bereiche" hidden></nav><div id="sag" role="status" hidden></div><dialog id="dl"></dialog><dialog id="td"></dialog><button id="tt" data-a="tAuf" hidden><b>Test</b><span></span></button><div id="lade">Ebb of Kings</div>
+<script>addEventListener('error',e=>{const l=document.getElementById('lade');if(l)l.textContent='3D startet auf diesem Gerät nicht. Versuch es in einem aktuellen Browser.'})</script>
+<script src="spiel.js" defer></script></body></html>
